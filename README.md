@@ -34,9 +34,11 @@ Cuento con el nivel C1 en inglés.
 | Rooms completadas | 236 (158 labs) |
 | Capability score | 63 | 
 
-### Formación práctica y certificados de plataformas
+## Formación práctica y certificados de plataformas
 
-- SOC Level 1 Path Completion Certificate
+| Certificación | Plataforma |
+|----------|-------------|
+|SOC Level 1 Path Completion Certificate | TryHackMe |
 
 # Proyectos
 
