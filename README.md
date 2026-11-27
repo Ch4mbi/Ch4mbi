@@ -22,6 +22,16 @@ Cuento con el nivel C1 en inglés.
 |----------|-------------|----------|----------|
 | KPMG | Cybersecurity Intern | Octubre 2026 - Actualidad | Apoyo en actividades relacionadas con planes de recuperación ante desastres (DRP) y continuidad operativa (PCO). <br> • Colaboración en la elaboración y actualización de documentación de continuidad y resiliencia. <br> • Preparación y actualización de materiales de formación y concienciación. <br> • Elaboración y revisión de informes y documentación de apoyo. <br> • Participación en simulaciones y ejercicios relacionados con continuidad operativa. <br> • Participación en simulacros de continuidad de negocio. |
 
+## Áreas de interés
+
+- Cyber Resilience & Business Continuity: Disaster Recovery Plans (DRP), continuidad operativa, resiliencia y gestión de incidentes.
+
+- Governance, Risk & Compliance: SGSI/ISMS, ISO 27001/27002, DORA, NIS2, RGPD y análisis de riesgos.
+
+- Digital Forensics & Incident Response: análisis de memoria, adquisición y preservación de evidencias, investigación forense y reconstrucción de incidentes.
+
+- Blue Team: análisis de logs, SIEM, detección y técnicas MITRE ATT&CK.
+
 ## Perfil TryHackMe
 
 [TryHackMe: Ch4mbi](https://tryhackme.com/p/Ch4mbi)
